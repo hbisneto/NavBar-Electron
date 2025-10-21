@@ -10,15 +10,23 @@
   },
   "build": {
     "appId": "com.bisneto.navbar",
-    "mac": { "category": "public.app-category.productivity" },
-    "win": { "target": "nsis" },
-    "linux": { "target": "AppImage" }
+    "mac": {
+      "category": "public.app-category.productivity",
+      "minimumSystemVersion": "11.7.10"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "electron": "^38.3.0"
+    "electron": "^37.6.0",
+    "electron-builder": "^26.0.12"
   }
 }
