@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Meu App Electron</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Barra de Menu Customizada -->
+  <div id="menu-bar" style="-webkit-app-region: drag;">
+    <div class="menu-section">
+      <span class="menu-item" data-action="file" style="-webkit-app-region: no-drag;">File</span>
+      <span class="menu-item" data-action="edit" style="-webkit-app-region: no-drag;">Edit</span>
+      <span class="menu-item" data-action="view" style="-webkit-app-region: no-drag;">View</span>
+    </div>
+    <div id="submenu" class="submenu hidden"></div>
+  </div>
+
+  <!-- Conteúdo Principal -->
+  <div id="app-content">
+    <h1>Bem-vindo ao Meu App Electron!</h1>
+    <p>Este é o conteúdo principal do seu aplicativo.</p>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
